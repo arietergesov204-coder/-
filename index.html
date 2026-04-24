@@ -1,12 +1,163 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=!, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Manas — Кыргызский ресторан</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700;900&family=Raleway:wght@300;400;600&display=swap" rel="stylesheet"/>
 </head>
 <body>
-    Lorem 
-    ipsum dolor sit amet consectetur adipisicing elit. Corporis vero delectus at nisi. Doloribus deleniti qui unde cupiditate adipisci veniam quisquam ipsum optio ab culpa, aliquam quasi, magnam natus facere exercitationem! Quaerat excepturi culpa atque explicabo molestias deleniti corrupti consequatur, perferendis recusandae doloribus expedita saepe voluptate aspernatur et aliquid distinctio est unde repudiandae modi? Adipisci vel expedita, labore nam, earum, libero aliquid ipsum qui reiciendis ratione nisi repudiandae quidem id perferendis. Aliquam explicabo molestiae praesentium necessitatibus ad iure esse quisquam soluta laborum quasi quos, maxime obcaecati eius ab cumque distinctio magni expedita libero sunt rem! Rem debitis assumenda accusantium nobis
+
+  <nav id="navbar">
+    <div class="logo">⚔️ MANAS</div>
+    <ul>
+      <li><a href="#food">Тамак</a></li>
+      <li><a href="#drinks">Суусундук</a></li>
+      <li><a href="#desserts">Таттуу</a></li>
+      <li><a href="#contacts">Байланыш</a></li>
+    </ul>
+    <div class="burger" onclick="toggleMenu()">☰</div>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tag">🇰🇬 Кыргыз Дасторкону</span>
+      <h1>МАНАС</h1>
+      <p class="hero-sub">Улуу баатырдын рухунда — байыркы даамдар, азыркы мезгилде</p>
+      <a href="#food" class="btn">Меню көрүү</a>
+    </div>
+    <div class="ornament-bottom">❖ ✦ ❖ ✦ ❖</div>
+  </section>
+
+  <section id="food" class="menu-section">
+    <div class="section-header fade-in">
+      <span class="section-tag">— Тамак —</span>
+      <h2>Негизги тамактар</h2>
+      <p>Кыргызстандын байыркы рецепттери боюнча даярдалган </p>
+    </div>
+    <div class="cards">
+      <div class="card fade-in">
+        <div class="card-img"><img src="/Еда/images.jpg" alt="Бешбармак"/></div>
+        <div class="card-body"><h3>Бешбармак</h3><p>Кыргыздын улуттук тамагы — эт, жука камыр жана сорпо менен</p><span class="price">450 сом</span></div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="/Еда/Лагман.jpg" alt="Лагман"/></div>
+        <div class="card-body"><h3>Лагман</h3><p>Кол менен созулган эрмен менен жасалган даамдуу шорпо</p><span class="price">320 сом</span></div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="/Еда/Манты.jpg" alt="Манты"/></div>
+        <div class="card-body"><h3>Манты</h3><p>Буу менен бышырылган эт толтурулган манты — үй даамы</p><span class="price">280 сом</span></div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="/Еда/Таш-кордо.jpg" alt="Таш-кордо"/></div>
+        <div class="card-body"><h3>Таш-кордо</h3><p>Таш үстүндө бышырылган кой этинен жасалган даамдуу эт</p><span class="price">11000 сом</span></div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="/Еда/шашлык.jpg" alt="Кусковой шашлык "/></div>
+        <div class="card-body"><h3>Шашлык</h3><p>От үстүндө бышырылган кой этинен жасалган даамдуу шашлык</p><span class="price">380 сом</span></div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="/Еда/Каза.jpg" alt="Казы"/></div>
+        <div class="card-body"><h3>Казы</h3><p>Атын этинен жасалган даамдуу эт </p><span class="price">380 сом</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="drinks" class="menu-section alt-bg">
+    <div class="section-header fade-in">
+      <span class="section-tag">— Суусундук —</span>
+      <h2>Ичимдиктер</h2>
+      <p>Кыргыздын салттуу ичимдиктери жана заманбап суусундуктар</p>
+    </div>
+    <div class="cards">
+      <div class="card fade-in">
+        <div class="card-img"><img src="/Еда/кымыз.jpg" alt="Кымыз"></div>
+        <div class="card-body"><h3>Кымыз</h3><p>Бийенин сүтүнөн жасалган улуттук ичимдик — күч жана саламаттык</p><span class="price">150 сом</span></div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="/Еда/Кара чай.jpg" alt="Чай"></div>
+        <div class="card-body"><h3>Чай</h3><p>Ысык кара чай — кыргыз дасторконун сөзсүз бөлүгү</p><span class="price">80 сом</span></div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="/Еда/Айран.jpg" alt="Айран"></div>
+        <div class="card-body"><h3>Айран</h3><p>Таза сүттөн жасалган салкын жана пайдалуу ичимдик</p><span class="price">100 сом</span></div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="/Еда/Максым.jpg" alt="Максым"></div>
+        <div class="card-body"><h3>Максым</h3><p>Дан эгиндеринен жасалган байыркы кыргыз суусундугу</p><span class="price">120 сом</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="desserts" class="menu-section">
+    <div class="section-header fade-in">
+      <span class="section-tag">— Таттуу —</span>
+      <h2>Десерттер</h2>
+      <p>Таттуу аяктоо — кыргыз салтынын даамдуу белеги</p>
+    </div>
+    <div class="cards">
+      <div class="card fade-in">
+        <div class="card-img"><img src="/Еда/Борсок.jpg" alt="Боорсок"></div>
+        <div class="card-body"><h3>Боорсок</h3><p>Майда кызартылган нан — той-тамашанын сөзсүз белеги</p><span class="price">120 сом</span></div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="/Еда/Чак-чак.jpg" alt="Чак-чак"></div>
+        <div class="card-body"><h3>Чак-чак</h3><p>Бал менен каткан нан кесиндилери — таттуу дастархан</p><span class="price">180 сом</span></div>
+      </div>
+      <div class="card fade-in">
+        <div class="card-img"><img src="/Еда/ЖЕНТ.jpg" alt="Жент"></div>
+        <div class="card-body"><h3>Жент</h3><p>Талкан жана бал менен жасалган байыркы кыргыз таттуусу</p><span class="price">160 сом</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacts">
+    <div class="section-header fade-in">
+      <span class="section-tag">— Байланыш —</span>
+      <h2>Биз менен байланышыңыз</h2>
+    </div>
+    <div class="contacts-grid">
+      <div class="contact-item fade-in">
+        <div class="contact-icon">📞</div>
+        <h3>Телефон</h3>
+        <p>+996 221 537 455</p>
+      </div>
+      <div class="contact-item fade-in">
+        <div class="contact-icon">📧</div>
+        <h3>Email</h3>
+        <p>arietergesov204@gmail.com</p>
+      </div>
+      <div class="contact-item fade-in">
+        <div class="contact-icon">🕐</div>
+        <h3>Иштөө убактысы</h3>
+        <p>Ежедневно<br/>08:00 — 22:00</p>
+      </div>
+      <div class="contact-item fade-in">
+        <div class="contact-icon">📍</div>
+        <h3>Дарек</h3>
+        <p>№63, им. Байышбек<br/>Жалал-Абад, Кыргызстан</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>⚔️ <strong>MANAS</strong> — Кыргыз дасторкону © 2026</p>
+    <p class="footer-sub">Манас баатырдын рухунда жасалган</p>
+  </footer>
+
+  <script>
+    window.addEventListener('scroll', () => {
+      document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+    });
+    function toggleMenu() {
+      document.querySelector('nav ul').classList.toggle('open');
+    }
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
 </body>
 </html>
